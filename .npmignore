@@ -1,0 +1,8 @@
+.nyc_output
+src
+test
+.prettierrc
+eslint.config.mjs
+package-lock.json
+tsconfig.json
+lib/**/*.js.map
